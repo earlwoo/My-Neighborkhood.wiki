@@ -5,14 +5,9 @@ _My-Neighborkhood_, a social platform for users to connect with their neighbors 
 ## [Feature List](https://github.com/earlwoo/My-Neighborkhood/wiki/Feature-List)
 List of features needed for the minimum viable product(MVP).
 
-## [Database Schema](https://github.com/earlwoo/My-Neighborkhood/wiki/Database-Schema)
-SQLAlchemy Database Schema.
+## [Database Schema & Backend Routes](https://github.com/earlwoo/My-Neighborkhood/wiki/Database-Schema)
+SQLAlchemy Database Schema and backend route. 
 
-## [API Routes](https://github.com/earlwoo/My-Neighborkhood/wiki/API-Routes)
-API routes will be used by the frontend for accessing the database from the backend and dynamically update the page. 
 
-## [Frontend Routes](https://github.com/earlwoo/My-Neighborkhood/wiki/Frontend-Routes)
-Routes that return a page that the user can interact with.
-
-## [User Stories](https://github.com/rsdimatulac/SlackX/wiki/User-Stories)
-A User Story is an explanation of a feature from the perspective of the user using the application.
+## [Wire Frame & Frontend Routes](https://github.com/earlwoo/My-Neighborkhood/wiki/Frontend-Routes)
+Routes user interact with and UI draft.
