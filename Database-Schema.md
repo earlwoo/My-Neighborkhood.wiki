@@ -43,11 +43,11 @@
 | column name      | data type       | details                  |
 |------------------|-----------------|--------------------------|
 | `id`             | integer         | not null, primary key    |
-| `name`           | string(25)      | not null, unique         |
+| `name`           | string(25)      | not null                 |
 | `created_at`     | datetime        | not null                 |
 | `updated_at`     | datetime        | not null                 |
 
-- A `chat` **hasMany** `users`
+- A `chat` **hasMany** `owners`
 - A `chat` **hasMany** `messages`
 
 ### `messages`
@@ -63,8 +63,8 @@
 
 - `user_id` references `owners(id)`
 - `chat_id` references `chat(id)`
-- A `message` **belongsTo** a `user`
-- A `message` **belongsTo** a `channel`
+- A `message` **belongsTo** a `owner`
+- A `message` **belongsTo** a `chat`
 
 ### `userChat`
 
@@ -77,4 +77,4 @@
 | `updated_at`   | datetime  | not null                       |
 
 - `user_id` references `owners(id)`
-- `chat_id` references `channels(id)`
+- `chat_id` references `chats(id)`
