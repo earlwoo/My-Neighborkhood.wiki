@@ -3,7 +3,7 @@
 
 # **Database Schema**
 
-### `owners`
+### `users`
 
 | column name       | data type      | details                   |
 |-------------------|----------------|---------------------------|
@@ -18,9 +18,9 @@
 | `created_at`      | datetime       | not null                  |
 | `updated_at`      | datetime       | not null                  |
 
-- A `owner` **hasMany** `messages`
-- A `owner` **hasMany** `chats`
-- A `owner` **hasOne** `pet`
+- A `user` **hasMany** `messages`
+- A `user` **hasMany** `chats`
+- A `user` **hasOne** `pet`
 
 ### `pets`
 
@@ -35,8 +35,8 @@
 | `created_at`      | datetime       | not null                  |
 | `updated_at`      | datetime       | not null                  |
 
-- `owner_id` references `owners(id)`
-- A `pet` **belongsTo** `owner`
+- `owner_id` references `users(id)`
+- A `pet` **belongsTo** `user`
 
 ### `chats`
 
@@ -47,7 +47,7 @@
 | `created_at`     | datetime        | not null                 |
 | `updated_at`     | datetime        | not null                 |
 
-- A `chat` **hasMany** `owners`
+- A `chat` **hasMany** `users`
 - A `chat` **hasMany** `messages`
 
 ### `messages`
@@ -61,9 +61,9 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-- `user_id` references `owners(id)`
+- `user_id` references `users(id)`
 - `chat_id` references `chat(id)`
-- A `message` **belongsTo** a `owner`
+- A `message` **belongsTo** a `user`
 - A `message` **belongsTo** a `chat`
 
 ### `userChat`
@@ -76,7 +76,7 @@
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 
-- `user_id` references `owners(id)`
+- `user_id` references `users(id)`
 - `chat_id` references `chats(id)`
 
 # API Routes
