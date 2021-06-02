@@ -78,3 +78,24 @@
 
 - `user_id` references `owners(id)`
 - `chat_id` references `chats(id)`
+
+# API Routes
+- This web app uses the following API routes to dynamically update the page.
+
+### `users`
+* GET /api/users/:id - User Profile
+* POST /api/users - Sign Up
+
+### `session`
+* POST /api/session - Log In
+* DELETE /api/session - Log Out
+
+### `chats`
+* GET /api/chats/ - fetch all subscribed chats
+* POST /api/chats/ - Create a chat
+
+### `messages`
+* GET /api/messages - Fetch all messages
+* POST /api/messages - Create a message
+* PATCH /api/messages - Edit a message
+* DELETE /api/messages/:id - Delete a message
