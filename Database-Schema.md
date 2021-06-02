@@ -14,7 +14,7 @@
 | `email`           | string(50)     | not null, unique          |
 | `hashed_password` | string binary  | not null                  |
 | `avatar`          | string(360)    |                           |
-| `bio`             | text           |                           |
+| `bio`             | text           | not null                  |
 | `created_at`      | datetime       | not null                  |
 | `updated_at`      | datetime       | not null                  |
 
