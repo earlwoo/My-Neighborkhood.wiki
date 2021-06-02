@@ -1,4 +1,5 @@
-![](https://dbdiagram.io/d/60b7180bb29a09603d179541)
+[Database](https://dbdiagram.io/d/60b7180bb29a09603d179541)
+
 
 # **Database Schema**
 
