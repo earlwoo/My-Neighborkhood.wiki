@@ -1,4 +1,4 @@
-[Database](https://dbdiagram.io/d/60b7180bb29a09603d179541)
+![borkdata](https://user-images.githubusercontent.com/73197963/120433640-7d785880-c349-11eb-81d0-579b68ba2bd1.PNG)
 
 
 # **Database Schema**
