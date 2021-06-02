@@ -1,4 +1,4 @@
-![borkdata](https://user-images.githubusercontent.com/73197963/120436560-10ff5880-c34d-11eb-9032-c48dcec466c3.PNG)
+![borkdata](https://user-images.githubusercontent.com/73197963/120519430-9b24dc80-c3a0-11eb-8cc1-e2942899030b.PNG)
 
 
 # **Database Schema**
