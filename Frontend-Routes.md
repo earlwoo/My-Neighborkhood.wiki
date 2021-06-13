@@ -7,16 +7,6 @@
 - Sign-up and Login Forms will be modals
 
 ## Home
-### `/home/:userId`
-- Returns the `home` page
-- Map of neighbors on app
-
-## Chats
-### `/home/:userId/chats`
-- Returns the `Chat` module
-- Create channel forms, direct message forms, and search will be modals
-
-## Chats
-### `/home/:userId/chats/:chatId`
-- Returns the `Chat` messages
-- Create channel forms, direct message forms, and search will be modals
+### `/main`
+- Returns the `main` page with map
+- Single page app makes chat and user info accessible on one page
