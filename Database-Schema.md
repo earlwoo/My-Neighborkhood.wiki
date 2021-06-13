@@ -15,6 +15,7 @@
 | `hashed_password` | string binary  | not null                  |
 | `avatar`          | string(360)    |                           |
 | `bio`             | text           | not null                  |
+| `location`        | text           | not null                  |
 | `created_at`      | datetime       | not null                  |
 | `updated_at`      | datetime       | not null                  |
 
@@ -80,22 +81,27 @@
 - `chat_id` references `chats(id)`
 
 # API Routes
-- This web app uses the following API routes to dynamically update the page.
+- This web app utilizes the following API routes in the back-end.
+### `auth`
+* GET /api/auth/ - Authenticate
+* POST /api/auth/login - Log in
+* POST /api/auth/signup - Sign up
+* DELETE /api/auth/logout - Log Out
 
 ### `users`
-* GET /api/users/:id - User Profile
+* GET /:id - Get specific user 
+* PATCH /:id - Edit user bio
+* PATCH /pet - Edit user pet
 * POST /api/users - Sign Up
 
-### `session`
-* POST /api/session - Log In
-* DELETE /api/session - Log Out
+### `all_users`
+* GET /api/all_users/ - Get all user profile
 
 ### `chats`
-* GET /api/chats/ - fetch all subscribed chats
+* GET /api/chats/ - Get all subscribed chats
 * POST /api/chats/ - Create a chat
 
 ### `messages`
-* GET /api/messages - Fetch all messages
-* POST /api/messages - Create a message
-* PATCH /api/messages - Edit a message
-* DELETE /api/messages/:id - Delete a message
+* GET /api/messages/:chatId - Fetch all messages for given chat
+* PATCH /api/messages/:messageId - Edit a specific message
+* DELETE /api/messages/:messageId - Delete a message
